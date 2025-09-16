@@ -5,4 +5,4 @@
 * [Новичихин Вячеслав](https://github.com/Novia2003)
 
 Ссылка на таск-трекер:
-...скоро будет
+* [Таск-трекер](https://github.com/orgs/LndProjectManagement/projects/1)
